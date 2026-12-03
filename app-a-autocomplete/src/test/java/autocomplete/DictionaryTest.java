@@ -10,15 +10,8 @@ import java.util.List;
 import java.util.Random;
 import java.util.TreeMap;
 import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
-/**
- * Tests shared by both solutions. They are written once, against the Dictionary
- * interface; Solution1Test and Solution2Test run them on each solution.
- *
- * <p>These tests are a STARTING POINT. You must add more (see the TODO list at the end).
- */
 abstract class DictionaryTest {
 
     /** Returns a new, empty dictionary of the solution being tested. */

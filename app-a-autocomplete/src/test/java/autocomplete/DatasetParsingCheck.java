@@ -146,8 +146,7 @@ public final class DatasetParsingCheck {
 
                     // Once the end marker is seen, all lines that follow are excluded
                     // license/back-matter lines.
-                    String remainingLine;
-                    while ((remainingLine = reader.readLine()) != null) {
+                    while (reader.readLine() != null) {
                         totalLines++;
                         licenseLinesAfterEnd++;
                     }
