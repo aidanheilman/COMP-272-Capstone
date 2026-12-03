@@ -9,23 +9,6 @@ import java.util.Set;
 
 /**
  * Solution 2 for the dictionary service.
- *
- * <p>TODO: Replace this comment with a short description of your solution:
- * <ul>
- *   <li>the data structure(s) used (e.g. "a hash table with separate chaining");</li>
- *   <li>where the code comes from: written by your team, adapted from course code,
- *       or a library class (e.g. java.util.TreeMap). Cite the source;</li>
- *   <li>the expected time complexity of each method below.</li>
- * </ul>
- * The full explanation of the implementation and of its expected performance
- * goes in your report.
- *
- * <p>You may rename this class to something more descriptive (e.g. TreeDictionary).
- * If you do, also rename it in Solution2Test.
- */
-
-/**
- * Solution 2 for the dictionary service.
  * A Red-Black tree, lexicographically ordered
  * 
  * The code is a combination of written by our team, adapted from course code, namely Assignment 4,
